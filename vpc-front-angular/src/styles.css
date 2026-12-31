@@ -1,1 +1,92 @@
-/* You can add global styles to this file, and also import other style files */
+/*estilos globales de la pag*/
+
+/*colorines*/
+:root {
+  --az: #15498c;
+  --cel: #84B1D9;
+  --arena: #C4AC82;
+  --bg: #F3F6F4;
+  --rojo: #ac1915;
+  --card: #fff;
+  --tx: #14263f;
+  --h: #15498c;
+  color-scheme: light;
+}
+
+/*modo oscuro*/
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1b2d;
+    --card: #18273e;
+    --tx: #e6edf5;
+    --h: #a9cdec;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--tx);
+  font: 17px/1.6 'Source Sans 3', system-ui, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Alegreya Sans', system-ui, sans-serif;
+  color: var(--h);
+  line-height: 1.15;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.w {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 56px 0;
+  scroll-margin-top: 90px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--az);
+  color: #fff;
+  border: 2px solid var(--az);
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.alt {
+  background: var(--card);
+  color: var(--h);
+}
+
+.rojo {
+  background: var(--rojo);
+  border-color: var(--rojo);
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--arena);
+  outline-offset: 2px;
+}

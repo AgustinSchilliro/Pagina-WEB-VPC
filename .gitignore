@@ -2,5 +2,12 @@
 # Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
 ################################################################################
 
+# Visual
 *.vsidx
 .vs/
+
+# Angular
+vpc-front-angular/node_modules/
+vpc-front-angular/.angular/
+vpc-front-angular/dist/
+vpc-front-angular/coverage/

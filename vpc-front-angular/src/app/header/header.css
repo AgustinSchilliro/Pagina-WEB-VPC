@@ -1,0 +1,32 @@
+header {
+  position: sticky; /*queda fijo arriba*/
+  top: 0;
+  background: #fff;
+  border-bottom: 3px solid var(--cel);
+  z-index: 2;
+}
+
+header .w{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-block: 8px;
+}
+
+header img{
+    width: 76px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.header-nav a {
+    color: #15498c;
+    text-decoration: none;
+    font-weight: 600;
+}

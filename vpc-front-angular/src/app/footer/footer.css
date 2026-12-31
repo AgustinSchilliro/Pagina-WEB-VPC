@@ -1,0 +1,36 @@
+footer {
+  background: #fff;
+  color: #15498c;
+  border-top: 3px solid var(--cel)
+}
+
+footer .w {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-block: 8px
+}
+
+footer img {
+  width: 76px
+}
+
+/*organiza botones horizontales*/
+.redes {
+  display: flex;
+  gap: 12px;
+}
+
+/*formato de icono individual*/
+.red {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: #15498c;
+  color: #fff;
+  font-size: 21px;
+  cursor: pointer;
+}
